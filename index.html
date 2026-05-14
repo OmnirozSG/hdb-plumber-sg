@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HDB Plumber SG | 24/7 Emergency Plumbing Service Singapore</title>
+  <meta name="description" content="Fast, reliable and trusted plumbing service in Singapore. 24/7 emergency plumbing, leaking repair, toilet bowl installation, water heater repair and drainage services." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --blue:#0b46a8;
+      --dark:#061836;
+      --red:#e31717;
+      --soft:#f5f8ff;
+      --line:#dbe5f4;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter,Arial,sans-serif;
+      color:var(--dark);
+      background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);
+    }
+    a{text-decoration:none;color:inherit}
+    .page{max-width:430px;margin:0 auto;background:#fff;min-height:100vh;box-shadow:0 0 40px rgba(0,0,0,.08)}
+    header{
+      position:sticky;top:0;z-index:20;
+      display:flex;align-items:center;justify-content:space-between;
+      padding:18px 20px;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);
+      border-bottom:1px solid rgba(11,70,168,.08)
+    }
+    .brand{display:flex;align-items:center;gap:10px}
+    .logo{
+      width:44px;height:44px;border-radius:12px;background:var(--blue);
+      display:grid;place-items:center;color:#fff;font-size:25px;font-weight:900;
+    }
+    .brand strong{display:block;font-size:19px;line-height:1;color:var(--blue);letter-spacing:-.4px}
+    .brand span{font-size:9px;letter-spacing:1.2px;font-weight:800;color:#142445}
+    .topcall{text-align:right}
+    .topcall small{display:block;color:var(--red);font-size:10px;font-weight:900}
+    .topcall b{font-size:20px;color:#111827}
+    .hero{padding:20px 20px 0;position:relative;overflow:hidden}
+    .pill{
+      display:inline-flex;gap:9px;align-items:center;border:1.5px solid var(--blue);
+      border-radius:999px;padding:10px 14px;font-size:13px;font-weight:900;color:var(--blue);
+      background:#fff;box-shadow:0 8px 20px rgba(11,70,168,.08)
+    }
+    .pill span{color:var(--red)}
+    h1{
+      margin:28px 0 10px;font-size:52px;line-height:.96;letter-spacing:-2px;
+      text-transform:uppercase;font-weight:900;color:#071a3c
+    }
+    h1 em{font-style:normal;color:var(--blue)}
+    .sub{font-size:18px;line-height:1.35;margin:0 0 20px;color:#15223d;font-weight:600}
+    .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0}
+    .trust{
+      text-align:center;border-right:1px solid var(--line);padding:4px 4px 0;
+      font-size:11px;font-weight:800;line-height:1.25;color:#111827
+    }
+    .trust:last-child{border-right:0}
+    .icon{
+      width:48px;height:48px;margin:0 auto 8px;border-radius:50%;display:grid;place-items:center;
+      background:#fff;border:1px solid #e6eefb;box-shadow:0 10px 22px rgba(16,51,105,.12);
+      color:var(--blue);font-size:25px;font-weight:900
+    }
+    .visual{position:relative;margin:10px -20px 0;min-height:335px;background:linear-gradient(180deg,#fff 0%,#eef5ff 100%)}
+    .plumber-card{
+      position:absolute;right:10px;top:10px;width:72%;height:320px;border-radius:28px 0 0 28px;
+      background:linear-gradient(135deg,#f8fbff,#d9e7fb);overflow:hidden;
+      box-shadow:-14px 18px 35px rgba(11,70,168,.16)
+    }
+    .plumber-card:before{
+      content:"";position:absolute;right:-18px;bottom:-30px;width:260px;height:260px;border-radius:50%;
+      background:radial-gradient(circle,#fff 0 28%,#dbe8f8 29% 57%,transparent 58%);
+    }
+    .person{
+      position:absolute;right:14px;bottom:0;width:205px;height:275px;border-radius:110px 110px 0 0;
+      background:linear-gradient(180deg,#123f92 0%,#082a6b 100%);
+    }
+    .person:before{
+      content:"";position:absolute;left:58px;top:22px;width:92px;height:92px;border-radius:50%;
+      background:#f3b68b;box-shadow:0 -24px 0 -2px #0b3277;
+    }
+    .person:after{
+      content:"👍";position:absolute;left:26px;top:128px;font-size:54px;filter:drop-shadow(0 8px 10px rgba(0,0,0,.2))
+    }
+    .toilet{
+      position:absolute;left:20px;bottom:30px;width:210px;height:150px;border-radius:30px;
+      background:#fff;border:1px solid #d8e2ef;box-shadow:0 14px 30px rgba(0,0,0,.12)
+    }
+    .toilet:before{
+      content:"";position:absolute;left:30px;top:-115px;width:115px;height:125px;border-radius:60px 60px 20px 20px;
+      border:18px solid #fff;box-shadow:0 5px 18px rgba(0,0,0,.1);background:transparent
+    }
+    .badge{
+      position:absolute;right:24px;top:16px;background:linear-gradient(180deg,#0d55c8,#073074);
+      color:#fff;border-radius:16px;padding:14px 12px;text-align:center;font-weight:900;
+      box-shadow:0 12px 28px rgba(11,70,168,.25);font-size:15px
+    }
+    .badge small{display:block;font-size:10px;margin-top:4px}
+    .cta{
+      display:flex;align-items:center;gap:14px;background:linear-gradient(135deg,#0b46a8,#062b72);
+      color:#fff;border-radius:16px;padding:16px;margin:0 20px 18px;box-shadow:0 15px 28px rgba(11,70,168,.28)
+    }
+    .cta .phone{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.35);font-size:28px}
+    .cta strong{display:block;font-size:16px}
+    .cta b{font-size:26px;letter-spacing:-1px}
+    .cta small{display:block;font-size:11px;font-weight:800;opacity:.9}
+    .services{margin:10px 20px 24px;background:linear-gradient(135deg,#062b72,#0b46a8);border-radius:18px;color:#fff;padding:18px 14px;box-shadow:0 14px 28px rgba(11,70,168,.25)}
+    .services h2{text-align:center;margin:-33px auto 12px;background:#1255c8;border-radius:999px;padding:9px 28px;width:max-content;font-size:14px;letter-spacing:.5px}
+    .service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    .service{border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px 10px;text-align:center;font-size:12px;font-weight:900;line-height:1.3}
+    .service i{display:block;font-style:normal;font-size:36px;margin-bottom:8px}
+    .stats{margin:0 20px 100px;background:#fff;border-radius:20px;padding:16px;box-shadow:0 15px 35px rgba(0,0,0,.08);border:1px solid #edf2fb}
+    .stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .stat{border:1px solid var(--line);border-radius:15px;padding:14px;text-align:center;font-weight:900;font-size:12px}
+    .stat b{display:block;color:var(--blue);font-size:30px;line-height:1}
+    .sticky{
+      position:fixed;left:50%;bottom:16px;transform:translateX(-50%);
+      width:min(390px,calc(100% - 28px));display:grid;grid-template-columns:1fr 1fr;gap:10px;z-index:30
+    }
+    .sticky a{border-radius:999px;padding:14px 12px;text-align:center;font-weight:900;color:#fff;box-shadow:0 12px 24px rgba(0,0,0,.18)}
+    .call{background:#0b46a8}.wa{background:#14a647}
+    @media (min-width:800px){
+      .page{max-width:1180px}
+      header{padding:20px 40px}
+      .hero{padding:60px 40px 0;display:grid;grid-template-columns:1fr 1fr;gap:30px}
+      h1{font-size:72px}
+      .visual{margin:0;min-height:470px;border-radius:34px}
+      .plumber-card{height:430px;width:90%}
+      .person{width:270px;height:360px}.toilet{width:260px;height:180px}
+      .cta{max-width:420px;margin:18px 0}
+      .services,.stats{max-width:1040px;margin-left:auto;margin-right:auto}
+      .service-grid{grid-template-columns:repeat(4,1fr)}
+      .stats-grid{grid-template-columns:repeat(6,1fr)}
+      .sticky{display:none}
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <a class="brand" href="#">
+        <div class="logo">⌂</div>
+        <div><strong>HDB PLUMBER SG</strong><span>PROFESSIONAL LICENSED PLUMBER</span></div>
+      </a>
+      <a class="topcall" href="tel:+6583287167"><small>24/7 EMERGENCY SERVICE</small><b>+65 8328 7167</b></a>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="pill"><span>⏰ 24/7</span> EMERGENCY PLUMBING SERVICES IN SINGAPORE</div>
+        <h1>Fast,<br>Reliable &<br><em>Trusted<br>Plumbing</em></h1>
+        <p class="sub">Your One-Stop Solution for All Plumbing and Sanitary Needs</p>
+
+        <div class="trust-grid">
+          <div class="trust"><div class="icon">24</div>24/7 Emergency Service</div>
+          <div class="trust"><div class="icon">$</div>Upfront Transparent Pricing</div>
+          <div class="trust"><div class="icon">✓</div>Licensed & Experienced Plumbers</div>
+          <div class="trust"><div class="icon">👍</div>Quality Work Guaranteed</div>
+        </div>
+
+        <a class="cta" href="tel:+6583287167">
+          <div class="phone">☎</div>
+          <div><strong>CALL NOW</strong><b>+65 8328 7167</b><small>24/7 EMERGENCY SUPPORT</small></div>
+        </a>
+      </div>
+
+      <div class="visual" aria-label="Professional plumber visual">
+        <div class="plumber-card"></div>
+        <div class="toilet"></div>
+        <div class="person"></div>
+        <div class="badge">WORKMANSHIP<br>GUARANTEE<small>QUALITY YOU CAN TRUST</small></div>
+      </div>
+    </section>
+
+    <section class="services">
+      <h2>WE SPECIALIZE IN</h2>
+      <div class="service-grid">
+        <div class="service"><i>💧</i>LEAKING REPAIR & PIPE REPLACEMENT</div>
+        <div class="service"><i>🚽</i>TOILET BOWL INSTALLATION & REPAIR</div>
+        <div class="service"><i>♨️</i>WATER HEATER INSTALLATION & REPAIR</div>
+        <div class="service"><i>🔧</i>UNBLOCKING & DRAINAGE SERVICES</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stats-grid">
+        <div class="stat"><b>10+</b>YEARS OF EXPERIENCE</div>
+        <div class="stat"><b>5000+</b>HAPPY CUSTOMERS</div>
+        <div class="stat"><b>24/7</b>EMERGENCY SUPPORT</div>
+        <div class="stat"><b>JOVEN</b>AUTHORIZED SERVICE PARTNER</div>
+        <div class="stat"><b>✓</b>EXPERIENCED & TRUSTED</div>
+        <div class="stat"><b>★</b>WORKMANSHIP GUARANTEE</div>
+      </div>
+    </section>
+
+    <div class="sticky">
+      <a class="call" href="tel:+6583287167">Call Now</a>
+      <a class="wa" href="https://wa.me/6583287167?text=Hi%20HDB%20Plumber%20SG%2C%20I%20need%20plumbing%20service">WhatsApp</a>
+    </div>
+  </main>
+</body>
+</html>
